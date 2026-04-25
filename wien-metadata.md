@@ -11,6 +11,16 @@ Using a directory allows different kinds of metadata to be added, in different f
 
 Each metadata type will have a well-known filename or subdirectory in that directory.
 
+## SBOMs
+
+SBOMs will be kept in the metadata directory.
+Details to be determined in thefuture.
+
+## VEX Data
+
+VEX data will be kept in the metadata directory.
+Details to be determined in thefuture.
+
 ## Automation Policies
 
 The use of LLMs by authors to analyse and fix bugs in CPAN modules has been increasing in the past year.
